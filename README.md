@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Eduardo!
 
-<!--
-**EduardoJM777/EduardoJM777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Desenvolvedor apaixonado por tecnologia e aprendizado contínuo**
 
-Here are some ideas to get you started:
+Bem-vindo ao meu perfil! Aqui você encontrará projetos, estudos e experimentos relacionados a desenvolvimento de software, arquitetura de sistemas e boas práticas de programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologias & Ferramentas
+
+* **Linguagens:** Java | TypeScript | JavaScript
+* **Frameworks:** Spring Boot | Angular
+* **Banco de Dados:** PostgreSQL | MySQL
+* **Ferramentas e Outros:** Git | Docker | REST APIs
+
+---
+
+## 📚 Foco Atual
+
+* Aprimorando conhecimentos em **Arquitetura de Software**
+* Estudando **Boas Práticas e Padrões de Projeto**
+* Aprofundando em **Spring Boot & Angular**
+
+---
+
+## 📈 Objetivos
+
+* Contribuir em projetos open source
+* Criar aplicações completas (Frontend + Backend)
+* Continuar evoluindo e compartilhando conhecimento
+
+---
+
+## 📫 Contato
+
+📧 Email: *[eduardo160403@edu.unipar.br](mailto:eduardo160403@edu.unipar.br)*
+💼 LinkedIn: [Eduardo Johanns](www.linkedin.com/in/eduardo-johanns-5a715630a)
+
+---
+
+⭐ *"A melhor maneira de prever o futuro é criá-lo."* – Peter Drucker
+
+Obrigado pela visita! 😊
